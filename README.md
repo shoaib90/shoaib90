@@ -4,7 +4,7 @@
 
 - 🌱 I’m currently learning everything 🤣
 - 👯 I’m looking to collaborate with other developers
-- 🥅 2026 Goals: Learn more about AI
+- 🥅 2027 Goals: Learn more about AI
 - ⚡ Fun fact: I love to read, travel and play football / cricket.
 
 ### Connect with me:
