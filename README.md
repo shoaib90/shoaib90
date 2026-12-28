@@ -45,15 +45,6 @@
 <br/>
 <br/>
 
----
-
-<details>
-  <summary>:zap: GitHub Stats</summary>
-
-  <img align="left" alt="shoaib GitHub Stats" src="./profile/stats.svg" />
-
-</details>
-
 [website]: https://shoaibkhan.netlify.com/
 [twitter]: https://twitter.com/iam_shoaib14
 [instagram]: https://instagram.com/itsshoaib_14
